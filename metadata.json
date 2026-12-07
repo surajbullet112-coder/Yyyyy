@@ -1,0 +1,8 @@
+{
+  "name": "MastiBase - Self-Hosted Video & Media Backend",
+  "description": "Self-hosted cloud media storage, adaptive video delivery, creator monetization, and Masti Video backend.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

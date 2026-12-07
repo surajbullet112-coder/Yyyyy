@@ -1,0 +1,12 @@
+# Tasks
+- [x] Fix 14 selected security findings across recovery, request authorization, private media, payout administration, table access, and upload validation; tests and database grants verified.
+- [x] Resolve client-reported view earnings. Views remain counted, automatic per-view credits are removed, and manual admin credits remain available; focused security tests passed.
+- [x] Restore the missing HLS route; browser uploads now save HLS with MP4 variants, and feeds, playback, and preloading expose HLS only when saved segments exist; route and fallback tests pass (18).
+- [x] Replace technical “no quality file” playback errors with clear Hindi wording; confirmed the 392×745 preview renders and the health endpoint responds.
+- [x] Show failed quality generation as incomplete and retry against the saved video without uploading a duplicate original.
+- [ ] Verify Masti Video uploads persist in Masti Base and return through the feed. Blocked: the connected Masti Video app and its upload flow are not available for end-to-end verification.
+- [x] Add authenticated same-user profile sync and update the Masti Video connector examples; the actual Masti Video profile screen still needs its source project to call the endpoint after saving.
+- [x] Finish in-app browser encoding and persistence of real 260p, 360p, 460p, 720p and 1080p MP4 files. Authenticated UI upload produced five files; selected stream URLs returned exact dimensions and every file decoded successfully.
+- [x] Verify moving playback in a browser with H.264 support. Done 2026-11-04: in the real player, clicking 260p/360p/460p/720p/1080p loaded the matching stream URL and the video element decoded exactly 462x260, 640x360, 818x460, 1280x720, 1920x1080; 260p playback advanced to t=2.47s with no error.
+- [x] Keep video quality processing within Masti Base; do not add an external service. No external service added; no fake quality implementation introduced.
+- [x] Keep likes, comments, shares, saves, follows, and following records after reopening; verified serialization and reload for each action. Existing stored state also contains saved social-action records.
